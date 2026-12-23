@@ -1,8 +1,13 @@
 import static Conditional_Statement.Solution.*;
 import static Conditional_Statement.SolutionIntermidiate.*;
 import static File_handling.emplyeeManagementSystem.*;
-
+//public static void secondLargest(){
+//    for (char a ='a'; a <= 'z'; a++){
+//        System.out.print(a + " ");
+//    }
+//}
 void main() {
+//    secondLargest();
 //    System.out.print("Hello World!\n");
 //// for Begineer
 //    // 1. Check Positive, Negative or Zero
@@ -126,104 +131,5 @@ void main() {
 //    addEmplyee();
 //    readEmplyee();
 
-    Scanner sc = new Scanner(System.in);
-
-    while (true) {
-
-        System.out.println("\n===== Employee Management System =====");
-        System.out.println("1. Add Employee");
-        System.out.println("2. Read All Employees");
-        System.out.println("3. Search Employee By ID");
-        System.out.println("4. Update Employee By ID");
-        System.out.println("5. Delete Employee By ID");
-        System.out.println("6. Delete All Employees");
-        System.out.println("7. Exit");
-
-        System.out.print("Enter your choice: ");
-        int choice = sc.nextInt();
-
-        switch (choice) {
-
-            case 1:
-                addEmplyee();
-                break;
-
-            case 2:
-                readEmplyee();
-                break;
-
-            case 3:
-                System.out.print("Enter Employee ID: ");
-                int searchId = sc.nextInt();
-
-                searchEmployeeById(searchId);
-                break;
-
-            case 4:
-                System.out.print("Enter Employee ID to Update: ");
-                int updateId = sc.nextInt();
-
-                sc.nextLine();
-
-                System.out.print("Enter New Name: ");
-                String name = sc.nextLine();
-
-                System.out.print("Enter New Surname: ");
-                String surname = sc.nextLine();
-
-                System.out.print("Enter New Age: ");
-                int age = sc.nextInt();
-                sc.nextLine();
-
-                System.out.print("Enter New Gender: ");
-                String gender = sc.nextLine();
-
-                System.out.print("Enter New Address: ");
-                String address = sc.nextLine();
-
-                System.out.print("Enter New Phone Number: ");
-                String phoneNumber = sc.nextLine();
-
-                System.out.print("Enter New Email: ");
-                String email = sc.nextLine();
-
-                updateEmployeeById(
-                        updateId,
-                        name,
-                        surname,
-                        age,
-                        gender,
-                        address,
-                        phoneNumber,
-                        email
-                );
-                break;
-
-            case 5:
-                System.out.print("Enter Employee ID to Delete: ");
-                int deleteId = sc.nextInt();
-
-                deleteEmployeeById(deleteId);
-                break;
-
-            case 6:
-                System.out.print("Are you sure? (yes/no): ");
-                String confirm = sc.next();
-                if (confirm.equalsIgnoreCase("yes")) {
-                    deleteAllEmployee();
-                } else {
-                    System.out.println("Deletion Cancelled");
-                }
-                break;
-
-            case 7:
-                System.out.println("Thank you for using Employee Management System!");
-                sc.close();
-                return;
-
-            default:
-                System.out.println("Invalid Choice");
-        }
-    }
 
 }
